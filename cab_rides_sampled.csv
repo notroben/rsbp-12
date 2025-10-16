@@ -1,0 +1,599 @@
+distance,cab_type,time_stamp,destination,source,price,surge_multiplier,id,product_id,name
+3.21,Lyft,1543836783836,Fenway,Theatre District,22.5,1.0,fe947360-ff94-4b45-9eac-f85649d93837,lyft_premier,Lux
+3.27,Lyft,1543427487308,North Station,Fenway,22.5,1.0,8a507f02-c897-4ec6-a38b-6a86fcba24dd,lyft_premier,Lux
+1.25,Lyft,1543291582475,West End,North End,13.5,1.0,1595fbbb-8107-4fd7-861d-6f5454a4b5ef,lyft_premier,Lux
+0.73,Lyft,1543867682369,Haymarket Square,North Station,11.0,1.0,40f3eb24-4c73-4b16-a5d7-26fda05e7496,lyft_premier,Lux
+2.81,Lyft,1544728205374,West End,Northeastern University,19.5,1.0,acb3763a-02ae-4403-a631-a0b557be4848,lyft_premier,Lux
+0.59,Lyft,1543464860705,South Station,Theatre District,10.5,1.0,d5b2b4e7-0fe2-4434-b718-637c33a3aec5,lyft_premier,Lux
+2.12,Lyft,1543559583439,Northeastern University,Theatre District,19.5,1.0,8083cc79-18d3-42b9-af89-8985babd6021,lyft_premier,Lux
+2.13,Lyft,1543297342512,South Station,North Station,16.5,1.0,74cc705e-279d-44ab-be96-7d1d54ef6de7,lyft_premier,Lux
+1.06,Lyft,1543797483276,North Station,North End,13.5,1.0,f34212e2-c6dc-43b5-8cca-d9a1eb383d5e,lyft_premier,Lux
+2.07,Lyft,1544674806129,South Station,North Station,16.5,1.0,6cc5e51a-4ed7-48d5-af21-f5ddb969e3e8,lyft_premier,Lux
+2.65,Lyft,1543282583488,Beacon Hill,Boston University,27.5,1.5,d780c79c-5731-48a1-8a7a-a0d3184bb3a0,lyft_premier,Lux
+2.42,Lyft,1543700283724,Beacon Hill,Northeastern University,16.5,1.0,8f102259-71f0-4f2c-ba09-5c6398528f1a,lyft_premier,Lux
+2.67,Lyft,1543697876049,Beacon Hill,Boston University,19.5,1.0,f07fd165-d0de-4442-b01c-9063d0fddee1,lyft_premier,Lux
+2.16,Lyft,1543491479529,Back Bay,South Station,19.5,1.0,1440111e-e70c-41ed-abb6-d6918efebfff,lyft_premier,Lux
+0.66,Lyft,1543628287666,West End,Haymarket Square,11.0,1.0,f32a6f93-3062-4f8d-89e1-556df0489f09,lyft_premier,Lux
+2.95,Lyft,1543292482060,North End,Back Bay,22.5,1.0,60743695-1b39-407e-a766-1a2977b5e02d,lyft_premier,Lux
+1.99,Lyft,1543674781685,Theatre District,Northeastern University,16.5,1.0,9456a2cd-898b-41e4-8ca7-c8d6f2139eb4,lyft_premier,Lux
+3.01,Lyft,1544876106581,Northeastern University,West End,22.5,1.0,75a4f0f1-a5cc-432f-9b8a-954159c669fd,lyft_premier,Lux
+3.26,Lyft,1545132010230,North Station,Northeastern University,19.5,1.0,68f99e5b-66db-4b95-bf09-87c7be4afbc3,lyft_premier,Lux
+0.77,Lyft,1544889913997,Haymarket Square,West End,11.0,1.0,45bab03f-9564-400a-be1f-9a3a2ee87df4,lyft_premier,Lux
+1.08,Lyft,1543520883591,Financial District,North End,13.5,1.0,078c98db-cd8f-4e3a-b6c3-77a38576e0fd,lyft_premier,Lux
+3.15,Lyft,1545018310204,Fenway,North Station,22.5,1.25,0caef32c-e6aa-423e-93b1-95baa6f4b7fc,lyft_premier,Lux
+4.56,Lyft,1544760013914,Fenway,Financial District,26.0,1.0,f7af9877-2a40-4996-9a01-cc884fced499,lyft_premier,Lux
+2.83,Lyft,1543562284502,West End,Fenway,19.5,1.0,35db6aca-26b9-4d60-b64c-419d92554d77,lyft_premier,Lux
+3.23,Lyft,1543849081013,North Station,Fenway,19.5,1.0,5ff9c01e-0199-43af-a7b9-0f2fbd798e92,lyft_premier,Lux
+2.41,Lyft,1544768710965,Beacon Hill,Northeastern University,19.5,1.0,f27275ce-d3c3-4ffe-9b36-af32ba78bf7a,lyft_premier,Lux
+1.77,Lyft,1543823879111,West End,South Station,16.5,1.0,df82a5a3-0613-4f6d-af53-8af6b9958b18,lyft_premier,Lux
+2.43,Lyft,1543534384192,Beacon Hill,Northeastern University,16.5,1.0,d0d125d5-48a1-4611-892d-c03d04943e19,lyft_premier,Lux
+0.45,Lyft,1543836783052,North Station,Haymarket Square,10.5,1.0,841cdac1-2454-4a16-8963-4e0243be610c,lyft_premier,Lux
+1.49,Lyft,1544806206308,Boston University,Back Bay,16.5,1.0,eb6786c6-8716-424d-8e29-4c3bd243ec09,lyft_premier,Lux
+1.74,Lyft,1545078610088,Beacon Hill,North End,19.5,1.0,db29ca72-5e7d-4d2c-a2f5-461c5aa65d3a,lyft_premier,Lux
+3.24,Lyft,1543884478990,North Station,Fenway,26.0,1.0,3fef702c-6dbf-46ea-8a79-07252ae51aaa,lyft_premier,Lux
+0.87,Lyft,1544934903485,Haymarket Square,West End,13.5,1.0,df97ce9a-c074-401b-bd24-84ace7c6597e,lyft_premier,Lux
+1.07,Lyft,1544722213385,Northeastern University,Back Bay,13.5,1.0,a3f57170-a88a-4acb-a2da-d673e5fe02ea,lyft_premier,Lux
+1.27,Lyft,1543339462054,Haymarket Square,Financial District,13.5,1.0,ddf8ffbd-1e74-41c2-9320-9a2b33b94e0b,lyft_premier,Lux
+3.34,Lyft,1545078905722,Northeastern University,North Station,19.5,1.0,58ce5142-c644-4860-b780-a89c2efb2d50,lyft_premier,Lux
+3.22,Lyft,1544995509469,Back Bay,South Station,22.5,1.0,5d3e46c8-9968-4250-a7fe-c05a692eca71,lyft_premier,Lux
+2.13,Lyft,1545122108686,South Station,North Station,16.5,1.0,c508e4d6-71c1-486c-978d-1ba1aa846416,lyft_premier,Lux
+2.58,Lyft,1545054911040,Beacon Hill,South Station,30.0,1.75,1fcd60f3-bf53-470b-be8d-786ba4cd931a,lyft_premier,Lux
+2.39,Lyft,1543559580554,Fenway,Beacon Hill,16.5,1.0,dec9e1b5-190f-4ecd-8dfd-e326f33c5ad4,lyft_premier,Lux
+3.13,Lyft,1543653781337,Boston University,North Station,19.5,1.0,d4e840b2-0639-4d70-bae1-46307cb075ea,lyft_premier,Lux
+3.16,Lyft,1543301122416,Fenway,Theatre District,19.5,1.0,77910a59-c318-4e13-8f86-0e95525a60b9,lyft_premier,Lux
+3.21,Lyft,1543751583650,North Station,Fenway,27.5,1.25,7e7514aa-ee5b-4463-aa3a-bc5f6fbffb04,lyft_premier,Lux
+2.38,Lyft,1544920211592,Beacon Hill,Fenway,16.5,1.0,a6d8b225-5828-4216-bc13-ad91f9a73619,lyft_premier,Lux
+1.28,Lyft,1543510077796,Haymarket Square,Financial District,13.5,1.0,82564d6e-3e87-45ae-9217-d7c6881bb051,lyft_premier,Lux
+1.89,Lyft,1544697606729,Beacon Hill,North End,16.5,1.0,2673ae92-4361-41d2-ad70-131162327e65,lyft_premier,Lux
+0.87,Lyft,1543279702152,Haymarket Square,West End,16.5,1.0,6fbd2eca-ff6c-4277-964e-46a04bdc0e54,lyft_lux,Lux Black
+2.99,Lyft,1543335863825,Fenway,West End,26.0,1.0,dbe3107c-02c1-41b6-ab40-876baaa29874,lyft_lux,Lux Black
+2.49,Lyft,1543711681018,Beacon Hill,North End,22.5,1.0,565c8974-146a-4dec-b4f2-af419a761ce0,lyft_lux,Lux Black
+0.99,Lyft,1543350442114,Haymarket Square,Financial District,16.5,1.0,1a0da6c6-48ac-45ae-8aa1-66aaa6209b4a,lyft_lux,Lux Black
+2.32,Lyft,1543730581388,Boston University,Beacon Hill,22.5,1.0,9bc08427-815a-4fd4-aa59-cc683be4501f,lyft_lux,Lux Black
+1.11,Lyft,1544847606971,Financial District,North End,16.5,1.0,d51df594-4143-49b8-a146-2492187cd5e3,lyft_lux,Lux Black
+1.06,Lyft,1545023110526,Financial District,Haymarket Square,16.5,1.0,45056152-e822-47f3-98ed-e85d439cb89b,lyft_lux,Lux Black
+0.7,Lyft,1544839805061,Financial District,South Station,16.5,1.0,fddb6a7a-a6e4-46f6-bcc9-9d4853edb47d,lyft_lux,Lux Black
+1.75,Lyft,1543897984011,Haymarket Square,Theatre District,19.5,1.0,e9267afe-1976-431f-814e-20cf014154c8,lyft_lux,Lux Black
+1.06,Lyft,1543777076101,North End,North Station,16.5,1.0,3c785526-6596-45a1-8d30-fa1d49cadc7d,lyft_lux,Lux Black
+3.24,Lyft,1543513978140,North Station,Northeastern University,27.5,1.0,a8136b64-8b64-47ca-a5b5-78026cbeb6ae,lyft_lux,Lux Black
+4.17,Lyft,1543652277456,Financial District,Northeastern University,32.5,1.0,9fd61bc1-46c0-435b-bf07-e59a230c305d,lyft_lux,Lux Black
+1.22,Lyft,1544880910857,North End,West End,19.5,1.0,9ce494fc-a589-4669-9238-dd1d96f54d50,lyft_lux,Lux Black
+0.57,Lyft,1545104406828,North Station,Haymarket Square,16.5,1.0,45824142-40b4-43eb-b9c4-6fd86026b6ad,lyft_lux,Lux Black
+1.19,Lyft,1544884812387,Theatre District,Haymarket Square,19.5,1.0,fad77197-948d-458e-a943-5263a49c971e,lyft_lux,Lux Black
+4.39,Lyft,1545008709571,Financial District,Fenway,32.5,1.0,3fa11f2c-c2aa-4050-a185-39d888e5378f,lyft_lux,Lux Black
+0.44,Lyft,1543288884228,South Station,Financial District,16.5,1.0,44d59dcb-5dc5-4652-99e4-7875b3e21da5,lyft_lux,Lux Black
+2.11,Lyft,1543787884554,West End,South Station,19.5,1.0,9f829fa3-9621-40a3-9d08-3fd3327ff915,lyft_lux,Lux Black
+0.53,Lyft,1545115511632,Financial District,South Station,16.5,1.0,ddae7208-cbb8-44eb-8779-edcb64cc171e,lyft_lux,Lux Black
+3.15,Lyft,1543641484148,Boston University,North Station,22.5,1.0,0c7515db-1af4-4427-b6cd-630f17cc5a0f,lyft_lux,Lux Black
+0.9,Lyft,1543720681634,Haymarket Square,North Station,16.5,1.0,256db4ea-9672-47ec-8b4d-37eba43d3019,lyft_lux,Lux Black
+1.72,Lyft,1544915713593,West End,South Station,22.5,1.0,f5cb9382-c537-469e-8472-0d98951ae404,lyft_lux,Lux Black
+1.11,Lyft,1543418186805,North Station,North End,16.5,1.0,2bccee18-74c7-4b54-a972-1e63ac06ef81,lyft_lux,Lux Black
+0.59,Lyft,1543603388501,Financial District,South Station,16.5,1.0,8c754870-bbc9-4835-87d2-3027cc4a0550,lyft_lux,Lux Black
+2.95,Lyft,1543575780424,Theatre District,Boston University,26.0,1.0,ac4a0088-c8c4-43f0-80c3-459f783b8a1a,lyft_lux,Lux Black
+1.96,Lyft,1544820610714,Back Bay,Haymarket Square,22.5,1.0,a6a4442c-9089-48c2-91f2-e9f517bcc15d,lyft_lux,Lux Black
+2.41,Lyft,1543461541273,Beacon Hill,Northeastern University,22.5,1.0,355862aa-b835-4c50-b7a3-f4b6e16b3968,lyft_lux,Lux Black
+2.43,Lyft,1543445228726,Beacon Hill,Northeastern University,22.5,1.0,0d2a4bee-d672-49dd-a78a-ad3fc80e96e6,lyft_lux,Lux Black
+1.93,Lyft,1543638483177,North Station,South Station,22.5,1.0,042a8319-885f-4cd3-9f40-bccf17a75d63,lyft_lux,Lux Black
+1.39,Lyft,1543412108186,Fenway,Back Bay,16.5,1.0,e5890847-fc03-49dc-bb08-fc8b8e92a0e5,lyft_lux,Lux Black
+1.74,Lyft,1543474381826,Haymarket Square,Theatre District,19.5,1.0,ea93b433-84d7-4167-b47a-dc5ecc34eeaf,lyft_lux,Lux Black
+4.33,Lyft,1543367182595,Northeastern University,Financial District,34.0,1.0,ee075d9d-53d5-48b2-aa8e-899e33a640b0,lyft_lux,Lux Black
+2.36,Lyft,1545035113161,South Station,Beacon Hill,22.5,1.0,f9c3a3d9-1165-4ca3-a84c-ef2401d6635c,lyft_lux,Lux Black
+1.01,Lyft,1543422187927,Haymarket Square,Financial District,18.35,1.0,4d92275d-7be4-4b6f-8fe6-d4bdd9932baf,lyft_lux,Lux Black
+2.12,Lyft,1545151504033,Northeastern University,Theatre District,22.5,1.0,c26d81bc-20d3-4e58-9f34-757384472322,lyft_lux,Lux Black
+1.13,Lyft,1543790884355,Financial District,North End,16.5,1.0,b84c8ee6-ef79-4313-8080-6e0b00202433,lyft_lux,Lux Black
+1.71,Lyft,1543364482184,South Station,West End,19.5,1.0,f0377cc9-9067-46ba-8d5b-226e11cf7641,lyft_lux,Lux Black
+1.08,Lyft,1544850910068,North End,North Station,16.5,1.0,f8751337-8418-46dc-a1d8-001699bce965,lyft_lux,Lux Black
+4.77,Lyft,1543871583246,Boston University,Theatre District,34.0,1.0,2b1f977a-06e7-48e6-ac14-cb089d533474,lyft_lux,Lux Black
+2.69,Lyft,1544704814274,Beacon Hill,Boston University,22.5,1.0,105fbe68-82e0-42ef-b832-bdab2d9f4cdd,lyft_lux,Lux Black
+0.71,Lyft,1544988010211,West End,Haymarket Square,16.5,1.0,c7852e61-45ac-4b97-a33d-b170fe1f33e4,lyft_lux,Lux Black
+0.56,Lyft,1543235350004,North Station,Haymarket Square,16.5,1.0,59b96519-cc84-4e6d-90dc-35302ad55f0f,lyft_lux,Lux Black
+1.44,Lyft,1544978113002,Fenway,Back Bay,19.5,1.0,866dcc97-3fe9-4a04-ade1-937c5868ece9,lyft_lux,Lux Black
+1.06,Lyft,1543574881498,North End,West End,16.5,1.0,01aebd61-0455-4c77-a3c4-2c53b6a5a8f2,lyft_lux,Lux Black
+4.3,Lyft,1544802311980,Financial District,Northeastern University,32.5,1.0,28272f9b-5983-4a8c-ab3f-1fad4475c358,lyft_lux,Lux Black
+1.49,Lyft,1543657380014,Fenway,Back Bay,16.5,1.0,2cef2a91-be52-443d-a1a1-0f5282f89e2f,lyft_lux,Lux Black
+2.31,Lyft,1545021905560,Boston University,Beacon Hill,30.0,1.0,58dc5973-4330-4b6c-88d2-f7e07f39695f,lyft_luxsuv,Lux Black XL
+1.11,Lyft,1543453687731,Theatre District,South Station,26.0,1.0,93f931e4-b7b2-4c71-8774-7ec164b62a66,lyft_luxsuv,Lux Black XL
+1.4,Lyft,1544924111290,Beacon Hill,Haymarket Square,26.0,1.0,2fe3fc2f-812d-4a8f-99e9-7e358fc62afa,lyft_luxsuv,Lux Black XL
+1.71,Lyft,1543806782486,South Station,North Station,27.5,1.0,cfdb1ce2-b72a-4dbc-9f8f-a74a65d971f3,lyft_luxsuv,Lux Black XL
+1.38,Lyft,1543459808830,South Station,Back Bay,34.0,1.25,8c323604-cc68-47d7-b766-63a6a7719e0d,lyft_luxsuv,Lux Black XL
+1.42,Lyft,1543462158587,South Station,West End,26.0,1.0,6cc1144a-b799-4aff-9ed0-87c944580db2,lyft_luxsuv,Lux Black XL
+2.46,Lyft,1543458548458,Northeastern University,Beacon Hill,30.0,1.0,d5072bf6-4d75-4cbe-89a3-f98711df5724,lyft_luxsuv,Lux Black XL
+1.4,Lyft,1543824477393,Fenway,Back Bay,27.5,1.0,f3c8f4c5-dfa2-428d-b090-a56266a3ec42,lyft_luxsuv,Lux Black XL
+3.12,Lyft,1544400257082,Fenway,Theatre District,55.0,1.5,24b0849f-1581-422c-b227-9302ad5be957,lyft_luxsuv,Lux Black XL
+3.18,Lyft,1543276454908,North Station,Northeastern University,38.5,1.0,65bfb047-4db6-4271-991f-8970317b8eee,lyft_luxsuv,Lux Black XL
+4.52,Lyft,1543596185237,Fenway,Financial District,38.5,1.0,e456d021-7427-4091-92b1-31a3b064cd17,lyft_luxsuv,Lux Black XL
+1.15,Lyft,1543678384016,Financial District,North End,26.0,1.0,5db65c48-0d44-4a4d-8ad9-de17524c4bda,lyft_luxsuv,Lux Black XL
+1.43,Lyft,1543519077878,Back Bay,Northeastern University,26.0,1.0,ac69af81-c6a3-456a-bae8-0975d8cf0d71,lyft_luxsuv,Lux Black XL
+1.7,Lyft,1543455520142,West End,South Station,27.5,1.0,1a9d9a10-f93d-4b9c-86bc-0b940654e90e,lyft_luxsuv,Lux Black XL
+3.16,Lyft,1544774410267,Back Bay,South Station,38.5,1.0,d7bf83c2-8a57-4ea4-8ca7-c7c5033f2130,lyft_luxsuv,Lux Black XL
+3.2,Lyft,1544950511599,Fenway,North Station,34.0,1.0,8b870f30-efda-4724-b4b5-4619f0941d9a,lyft_luxsuv,Lux Black XL
+2.84,Lyft,1543448647969,West End,Fenway,52.5,1.75,e353ae8a-135c-4707-9bba-0d80a58459f8,lyft_luxsuv,Lux Black XL
+2.54,Lyft,1544916304311,Back Bay,North End,32.5,1.0,68c98136-924c-4b15-a66f-17ed5477828a,lyft_luxsuv,Lux Black XL
+3.19,Lyft,1544980512339,Northeastern University,Financial District,38.0,1.0,00ee6ad9-2828-41f1-b387-7d88d66b8310,lyft_luxsuv,Lux Black XL
+2.23,Lyft,1543748582399,Haymarket Square,Back Bay,34.0,1.0,7022f6d8-a5e5-4dee-a817-b6c185fae1d0,lyft_luxsuv,Lux Black XL
+2.98,Lyft,1543424708192,Fenway,West End,32.5,1.0,a88e163e-e37b-4111-b3f9-9ca6e7289e20,lyft_luxsuv,Lux Black XL
+2.91,Lyft,1545120913705,Fenway,West End,32.5,1.0,0da0bb7b-df8a-44d2-90c4-25a0ff73a792,lyft_luxsuv,Lux Black XL
+2.11,Lyft,1543546382412,Northeastern University,Theatre District,47.5,1.5,3f85856c-3c24-45a2-af21-11979667046c,lyft_luxsuv,Lux Black XL
+2.66,Lyft,1543434428423,Beacon Hill,Boston University,30.0,1.0,238b0067-a9b5-4562-812b-97faac57b1ed,lyft_luxsuv,Lux Black XL
+4.44,Lyft,1543334962158,Financial District,Fenway,38.5,1.0,0d2cad36-89dc-416d-8c59-3d88cf8b6562,lyft_luxsuv,Lux Black XL
+1.52,Lyft,1543410386811,North End,Beacon Hill,27.5,1.0,42158218-c9b3-4ee0-ab34-80bb154456c1,lyft_luxsuv,Lux Black XL
+3.39,Lyft,1543287081936,Northeastern University,Financial District,38.0,1.0,2b6c66a0-5849-4aec-80c9-07bb7fae05c1,lyft_luxsuv,Lux Black XL
+1.45,Lyft,1543703282567,Back Bay,Boston University,26.0,1.0,1ec380dd-8908-4705-9356-d0272f2ebc8f,lyft_luxsuv,Lux Black XL
+3.54,Lyft,1543491779798,North Station,Boston University,38.5,1.0,3fd54b2e-ca4f-4228-93ad-318dc43e666a,lyft_luxsuv,Lux Black XL
+1.49,Lyft,1543645384914,South Station,Beacon Hill,27.5,1.0,4ef4d316-17b7-44c8-af64-05290a49c970,lyft_luxsuv,Lux Black XL
+1.45,Lyft,1544820309680,Back Bay,Northeastern University,27.5,1.0,961562c6-b977-421d-890f-00ff5f95d06d,lyft_luxsuv,Lux Black XL
+3.16,Lyft,1543761777548,Boston University,North Station,34.0,1.0,0fe86814-efc9-416f-9094-2ab8d75e2bce,lyft_luxsuv,Lux Black XL
+2.32,Lyft,1543349182212,Boston University,Beacon Hill,30.0,1.0,bf09d581-f91b-487d-9071-c3c722b90b68,lyft_luxsuv,Lux Black XL
+3.22,Lyft,1543237689570,Back Bay,South Station,38.0,1.0,fcf49091-d0ba-46fc-a07b-7b15cef71eb5,lyft_luxsuv,Lux Black XL
+4.31,Lyft,1544687108495,Financial District,Fenway,42.5,1.0,b0593d0c-e58c-4218-824b-f9ca6beaf3df,lyft_luxsuv,Lux Black XL
+0.63,Lyft,1544671799591,Haymarket Square,North Station,26.0,1.0,b4ee3ec0-0951-4651-b45d-05cdc450678e,lyft_luxsuv,Lux Black XL
+1.05,Lyft,1543563179441,Financial District,Haymarket Square,27.5,1.0,fea2623a-caee-466e-adf7-5038b5ddc7d8,lyft_luxsuv,Lux Black XL
+1.57,Lyft,1543565880201,Back Bay,Northeastern University,38.5,1.5,7bd5c4ed-559b-4d14-af99-6462e1e0eddc,lyft_luxsuv,Lux Black XL
+1.85,Lyft,1544988903316,West End,South Station,30.0,1.0,f6ec8e3f-853e-4cd6-8c55-ad0387d56877,lyft_luxsuv,Lux Black XL
+4.45,Lyft,1545093608732,Fenway,Financial District,45.5,1.0,1db46cf8-bcdb-4910-9aa9-3c14ffc81070,lyft_luxsuv,Lux Black XL
+2.57,Lyft,1543270089697,South Station,Back Bay,32.5,1.0,dac8ddb2-5f85-472e-a13d-265bc1332f9c,lyft_luxsuv,Lux Black XL
+1.23,Lyft,1543632782611,North End,Financial District,26.0,1.0,e79d0dda-dca0-4856-8c2e-56f99d8d70cc,lyft_luxsuv,Lux Black XL
+1.15,Lyft,1543448647652,Beacon Hill,Haymarket Square,26.0,1.0,961e6cde-e754-4b74-88df-c369bb666a16,lyft_luxsuv,Lux Black XL
+1.54,Lyft,1544773503660,Theatre District,North End,26.0,1.0,ed4ad0f4-b566-4951-88b4-eb2b1f594fb1,lyft_luxsuv,Lux Black XL
+1.42,Lyft,1544867709787,North End,Beacon Hill,27.5,1.0,29eac8f8-ab68-4402-8705-824fe34339fd,lyft_luxsuv,Lux Black XL
+1.38,Lyft,1543666676180,Fenway,Back Bay,34.0,1.25,58590358-9d57-4fad-965a-6d9d725431fa,lyft_luxsuv,Lux Black XL
+1.07,Lyft,1544828106798,Theatre District,South Station,9.0,1.25,ac9ab799-869a-4c53-8ae6-efe31afafea9,lyft,Lyft
+1.45,Lyft,1545085509977,North End,Beacon Hill,7.0,1.0,2bb42263-142c-4a60-ba47-182d428843a9,lyft,Lyft
+0.63,Lyft,1543677478076,Financial District,South Station,7.0,1.0,6d6b9908-4960-41a9-961b-6618a4157d9e,lyft,Lyft
+1.74,Lyft,1543286181912,South Station,West End,7.0,1.0,ea3dd596-4ed3-42fd-a76b-8c1743fcc7be,lyft,Lyft
+1.48,Lyft,1545066910374,Fenway,Back Bay,7.0,1.0,221b65db-07fb-449f-8a03-812450f84b17,lyft,Lyft
+1.55,Lyft,1543641480059,Back Bay,Fenway,7.0,1.0,a79c27e4-5712-4a84-a8e9-4e88a30473f5,lyft,Lyft
+1.08,Lyft,1543514584125,North End,North Station,7.0,1.0,a53326ee-4c5a-4b15-8f9b-6c32da38a4ab,lyft,Lyft
+1.06,Lyft,1543598582236,Northeastern University,Back Bay,7.0,1.0,445c6b0d-5443-4f3a-ac9c-4365c0fc2166,lyft,Lyft
+1.73,Lyft,1545111010425,North End,Theatre District,9.0,1.0,684d98e0-0a6d-4b40-9050-5527f3ca19fc,lyft,Lyft
+2.43,Lyft,1544880310269,Beacon Hill,Fenway,10.5,1.0,359c1d1a-0b37-4762-9bb4-22b512415307,lyft,Lyft
+2.63,Lyft,1545001810997,South Station,Back Bay,10.5,1.0,3113314f-4001-4d5b-89c5-e9d4ccb82799,lyft,Lyft
+0.44,Lyft,1543703577808,North Station,Haymarket Square,7.0,1.0,5bcecd62-be65-4c78-bd91-9d0e6d098c35,lyft,Lyft
+3.1,Lyft,1543460348565,Boston University,North Station,10.5,1.0,068edd9a-49a4-431d-9c67-3ddc7e06db55,lyft,Lyft
+3.01,Lyft,1545128410045,Theatre District,Boston University,10.5,1.0,67dcb2d9-92c2-4d29-82fe-3f8cc48d30d5,lyft,Lyft
+1.33,Lyft,1543264689952,Beacon Hill,Haymarket Square,9.0,1.0,5fc590a6-8cac-4008-97a4-500dcf7bcb63,lyft,Lyft
+2.26,Lyft,1543845177906,Boston University,Beacon Hill,9.0,1.0,9585d98d-5a25-410a-aa61-81bcbf94afb4,lyft,Lyft
+0.61,Lyft,1543354403743,South Station,Theatre District,10.5,1.5,3007496c-ea8b-4664-8688-a65e22c847a2,lyft,Lyft
+2.31,Lyft,1544886309715,Haymarket Square,Back Bay,9.0,1.0,64611a4d-39e3-42fe-ad23-b522de6d4d39,lyft,Lyft
+2.99,Lyft,1543313363728,North End,Back Bay,16.5,1.5,9fda246c-1bbf-4ff0-86fa-470e8cfea5d9,lyft,Lyft
+1.11,Lyft,1543455488058,Northeastern University,Back Bay,7.0,1.0,f4c06e26-d29d-49fc-aaf3-bc1cecacf5e0,lyft,Lyft
+1.08,Lyft,1545049211360,Financial District,North End,7.0,1.0,ed870977-de42-4aba-994f-298ec8f51f9a,lyft,Lyft
+0.44,Lyft,1543447421220,South Station,Financial District,7.0,1.0,5708328c-edbc-4e97-b022-4c17217396cf,lyft,Lyft
+2.86,Lyft,1543570381988,Boston University,West End,11.0,1.0,d2a954ea-bbb2-4eb5-9589-8b3cfa868309,lyft,Lyft
+1.5,Lyft,1544981111012,Back Bay,Fenway,11.0,1.75,945bfe68-ae68-4f4c-903e-d5433504aa7d,lyft,Lyft
+1.2,Lyft,1545127509846,Northeastern University,Back Bay,10.5,1.75,19504335-45e8-426f-9e62-1fccbc6b3852,lyft,Lyft
+2.45,Lyft,1543823881916,Beacon Hill,Fenway,13.5,1.5,919f9d6f-e91c-4e7b-8cf7-0ad360573643,lyft,Lyft
+2.82,Lyft,1543316962242,West End,Northeastern University,9.0,1.0,2c5e63c8-490a-46cd-afb7-e2adeaf3cece,lyft,Lyft
+3.1,Lyft,1543247410455,Boston University,Theatre District,11.0,1.0,c0ec4b30-059b-4e17-8b42-5905bc8b8a31,lyft,Lyft
+2.58,Lyft,1544687411762,Beacon Hill,South Station,9.0,1.0,c972b8d7-283f-40f1-af73-125623e37616,lyft,Lyft
+1.44,Lyft,1544885111033,South Station,Back Bay,7.0,1.0,4f7ea1c5-090d-4053-93c7-353f90acfc11,lyft,Lyft
+3.15,Lyft,1544783116297,Fenway,North Station,10.5,1.0,f0c4026b-7376-4860-bb4c-ec4d3c9b361e,lyft,Lyft
+2.71,Lyft,1545022505576,Beacon Hill,Boston University,10.5,1.0,2da2b538-56b8-4e40-ab87-ffd67362ab05,lyft,Lyft
+0.87,Lyft,1544934903485,Haymarket Square,West End,7.0,1.0,d10f3038-923a-40c0-89a5-fb4f80a1af9b,lyft,Lyft
+3.13,Lyft,1545092711315,Northeastern University,Financial District,11.0,1.0,bc6d8027-047c-410f-9005-e6cc96ff64a0,lyft,Lyft
+0.71,Lyft,1544732705939,Haymarket Square,West End,7.0,1.0,c03e7942-b839-426b-a508-819397d03b74,lyft,Lyft
+1.2,Lyft,1543361962159,West End,North End,7.0,1.0,fb126e2c-883d-46e0-9527-1371f75acb62,lyft,Lyft
+3.27,Lyft,1543648382359,North Station,Northeastern University,10.5,1.0,cd10dac0-46f1-4879-9f39-62e581e0a451,lyft,Lyft
+2.51,Lyft,1543718280427,Back Bay,North End,11.0,1.0,f04e6280-01de-40a6-80dd-3ac887f47b2c,lyft,Lyft
+2.41,Lyft,1544859005616,Back Bay,Haymarket Square,9.0,1.0,119ba19d-3821-4bfd-a63e-f98362c7e4f4,lyft,Lyft
+2.39,Lyft,1543717386118,Fenway,Beacon Hill,9.0,1.0,af792d1f-298f-4a31-9374-c681cb115fb3,lyft,Lyft
+2.8,Lyft,1543456120704,West End,Fenway,10.5,1.0,55d96daa-6296-4e70-81ce-bb2ef8517a71,lyft,Lyft
+2.98,Lyft,1544826612482,Theatre District,Boston University,10.5,1.0,25206040-4458-499d-8f9f-9355b2492b33,lyft,Lyft
+2.4,Lyft,1543599777637,South Station,Beacon Hill,10.5,1.0,af124049-691e-4243-8498-80f87100fb23,lyft,Lyft
+1.06,Lyft,1543526579886,North End,West End,7.0,1.0,b5e2836f-b39e-4edc-bc88-f30b57c4adc3,lyft,Lyft
+2.3,Lyft,1543340182220,Haymarket Square,Back Bay,9.0,1.0,b53f2e34-bd4c-44cb-9f91-6d89157355eb,lyft,Lyft
+1.53,Lyft,1543270270443,Back Bay,Fenway,7.0,1.0,54e41ae1-1e31-43c3-95f1-e71e72572c5c,lyft,Lyft
+1.07,Lyft,1544828106798,Theatre District,South Station,16.5,1.25,884acae2-7e2d-4571-9928-77265812005c,lyft_plus,Lyft XL
+4.16,Lyft,1543591085516,Financial District,Northeastern University,19.5,1.0,fcd744c4-ccaf-414c-b000-8b28526f7c92,lyft_plus,Lyft XL
+2.31,Lyft,1545095111278,Haymarket Square,Back Bay,13.5,1.0,4db03369-f436-4cd5-8d7c-9022ea873b68,lyft_plus,Lyft XL
+0.95,Lyft,1543542177343,Beacon Hill,Haymarket Square,11.0,1.0,a2c62d95-fd41-4289-8ba8-c94ed72805e0,lyft_plus,Lyft XL
+2.98,Lyft,1543758182265,Theatre District,Boston University,16.5,1.0,1227f13d-0ea1-4b49-81bf-7d62ffe08cad,lyft_plus,Lyft XL
+1.77,Lyft,1543724584557,Beacon Hill,North End,13.5,1.0,cc4b64af-acce-4a1f-b862-b45d1cb040d1,lyft_plus,Lyft XL
+1.31,Lyft,1545021604922,Beacon Hill,Haymarket Square,13.5,1.0,de225db0-7f69-40cf-b76d-ea3b50ff7c3a,lyft_plus,Lyft XL
+1.73,Lyft,1543483082326,North End,Theatre District,13.5,1.0,db48f4fc-ffc6-4ff4-8e17-04d8f49cd73b,lyft_plus,Lyft XL
+1.75,Lyft,1543445020939,Haymarket Square,Theatre District,13.5,1.0,01e81cbd-e4e8-42bc-b922-ff9bfc9e89d8,lyft_plus,Lyft XL
+2.92,Lyft,1543314082168,Back Bay,North End,16.5,1.0,1a3f396c-38fa-4cc7-9619-88355783218d,lyft_plus,Lyft XL
+3.22,Lyft,1544930105102,North Station,Northeastern University,16.5,1.0,8cf31787-5267-47a4-97d2-852ec784e7ac,lyft_plus,Lyft XL
+3.23,Lyft,1545116709755,North Station,Fenway,16.5,1.0,2b00d6b5-4254-4603-a4ee-27df688f0459,lyft_plus,Lyft XL
+2.67,Lyft,1543697876049,Beacon Hill,Boston University,16.5,1.0,35f71084-1435-4c96-be01-80289d1d0c6c,lyft_plus,Lyft XL
+3.01,Lyft,1543278614754,Theatre District,Boston University,16.5,1.0,db54cf6c-2b16-44c5-b5ae-0796dc63eed7,lyft_plus,Lyft XL
+0.64,Lyft,1544931303926,South Station,Theatre District,9.0,1.0,595bb244-fbb1-47c6-af69-4bf7a1bcc648,lyft_plus,Lyft XL
+1.07,Lyft,1545055811501,North End,West End,11.0,1.0,aa9cd8c7-b883-442d-8d7b-ead4e9c6462a,lyft_plus,Lyft XL
+0.44,Lyft,1543288884228,South Station,Financial District,9.0,1.0,08fae56d-1738-4597-a8d0-a3ca792bae12,lyft_plus,Lyft XL
+1.35,Lyft,1543280354936,Back Bay,Northeastern University,11.0,1.0,576bb3da-bb34-42c0-a522-ec5d18b45171,lyft_plus,Lyft XL
+2.68,Lyft,1544703309344,South Station,Back Bay,16.5,1.0,29ebb4ab-b1fa-4f34-8098-2b24b165aa71,lyft_plus,Lyft XL
+2.32,Lyft,1543702679464,Boston University,Beacon Hill,16.5,1.0,b90105f5-d102-48df-950f-48f20b419c5a,lyft_plus,Lyft XL
+1.11,Lyft,1543694876302,North Station,North End,11.0,1.0,61ec8fda-5745-4bbe-81a2-2ce9ea33972b,lyft_plus,Lyft XL
+3.15,Lyft,1543855082877,Fenway,North Station,22.5,1.25,3e99a876-86cd-46b4-9629-ed883b5eb0f7,lyft_plus,Lyft XL
+2.96,Lyft,1543811583237,Theatre District,Boston University,16.5,1.0,ac0bd4b3-61d4-4325-8be3-ebe84fa03b71,lyft_plus,Lyft XL
+3.15,Lyft,1544718009955,Fenway,North Station,16.5,1.0,abd7e855-93bf-49f7-a121-a6b2707192ed,lyft_plus,Lyft XL
+2.44,Lyft,1543565879326,Beacon Hill,Northeastern University,13.5,1.0,0fc30924-39cf-4f75-999c-453c0d52df6d,lyft_plus,Lyft XL
+2.96,Lyft,1543485180267,Theatre District,Boston University,16.5,1.0,30d416c9-1f62-43a8-b59e-a10685018260,lyft_plus,Lyft XL
+1.77,Lyft,1543823879111,West End,South Station,13.5,1.0,2f64e529-e95e-462e-ae14-bccb5a527180,lyft_plus,Lyft XL
+2.9,Lyft,1543852079420,Fenway,West End,16.5,1.0,63d5d0fe-ec39-4738-b8b4-cb61e04cee9c,lyft_plus,Lyft XL
+0.43,Lyft,1543316242036,South Station,Financial District,9.0,1.0,597fd1c8-7446-42eb-adc4-11113a492962,lyft_plus,Lyft XL
+2.7,Lyft,1543502280767,Theatre District,Fenway,16.5,1.0,be760402-ae45-4067-8c79-a2e0988d07b0,lyft_plus,Lyft XL
+0.56,Lyft,1543895576416,North Station,Haymarket Square,10.5,1.0,3b4e688a-238b-49d8-a7c8-db0169f3867d,lyft_plus,Lyft XL
+4.33,Lyft,1543367182595,Northeastern University,Financial District,22.5,1.0,a57daaf4-70ea-4989-af2d-bc0a704f6116,lyft_plus,Lyft XL
+0.53,Lyft,1543315524187,Financial District,South Station,9.0,1.0,c51e590e-b419-4c9b-b6cd-23180b861a42,lyft_plus,Lyft XL
+2.62,Lyft,1543777382451,Beacon Hill,Boston University,16.5,1.0,465047ba-c6dc-4bf4-840e-d9328ae2ab07,lyft_plus,Lyft XL
+1.26,Lyft,1543439107849,North End,Financial District,19.5,2.0,33d400e3-3a7d-4048-8ae5-515b88ddb249,lyft_plus,Lyft XL
+1.01,Lyft,1544903415016,Financial District,Haymarket Square,11.0,1.0,d6bd1d13-451b-40f9-a731-157d4977e4b7,lyft_plus,Lyft XL
+3.23,Lyft,1544921709449,West End,Fenway,19.5,1.0,01fb72d2-f343-4e66-86c4-19295fdac1ac,lyft_plus,Lyft XL
+2.91,Lyft,1545010208693,Fenway,West End,16.5,1.0,02e0b411-c773-407c-9134-12e06cdcc498,lyft_plus,Lyft XL
+0.99,Lyft,1543684077330,North Station,North End,10.5,1.0,fabb32ca-999c-4eb8-9b2f-9b6d88cc1e9c,lyft_plus,Lyft XL
+2.07,Lyft,1544849110952,South Station,North Station,13.5,1.0,50a4f507-8564-4611-9c65-157acf5144c6,lyft_plus,Lyft XL
+0.76,Lyft,1543429567805,Haymarket Square,West End,9.0,1.0,1d19cd96-5b3d-4118-bcf6-a33be1af90e1,lyft_plus,Lyft XL
+1.36,Lyft,1543486981066,Haymarket Square,Beacon Hill,13.5,1.0,33413363-d7fb-463f-ab0d-0be15fb59b9e,lyft_plus,Lyft XL
+1.46,Lyft,1543724586942,Back Bay,Fenway,13.5,1.0,128f90bb-081b-4f7a-baab-7ad7cc8510d2,lyft_plus,Lyft XL
+1.06,Lyft,1543526579886,North End,West End,11.0,1.0,e392cae2-9ea3-45ce-9af8-ad564d756142,lyft_plus,Lyft XL
+0.44,Lyft,1543646580632,South Station,Financial District,10.5,1.0,9ac04217-fab8-4c25-9106-37d4d0802ea9,lyft_plus,Lyft XL
+2.87,Lyft,1543665176096,Boston University,West End,16.5,1.0,0ef11a6a-b9fa-42cb-95e9-59f64052dff0,lyft_plus,Lyft XL
+3.17,Lyft,1543501979517,Fenway,North Station,7.0,1.0,8cd35274-aed6-4f5a-a51b-b2cff3e9d398,lyft_line,Shared
+3.54,Lyft,1543612688572,North Station,Boston University,7.0,1.0,3d3725f2-4cfd-452d-a88d-3a01a9125e19,lyft_line,Shared
+2.47,Lyft,1543458860690,South Station,Beacon Hill,5.0,1.0,0a545f02-bd64-46bb-aedf-49739f903b2d,lyft_line,Shared
+1.72,Lyft,1543437847562,Haymarket Square,Theatre District,5.0,1.0,0e411873-38b4-4f6f-9c1d-47ff04c677c3,lyft_line,Shared
+1.45,Lyft,1545144012190,Back Bay,Fenway,3.0,1.0,82f3f6b2-e07e-49e8-a619-4387782b07b4,lyft_line,Shared
+2.77,Lyft,1543402283107,West End,Northeastern University,7.0,1.0,9d344596-0e8d-419e-859a-a95c4227682b,lyft_line,Shared
+2.42,Lyft,1543821178775,Beacon Hill,Fenway,7.0,1.0,759826e9-6ae3-4155-b05d-3b9ce5f52225,lyft_line,Shared
+3.35,Lyft,1543315882565,Northeastern University,North Station,9.0,1.0,56ea3543-c240-4007-a5cf-33306a04c157,lyft_line,Shared
+0.48,Lyft,1543705977438,South Station,Financial District,2.5,1.0,ef9c0571-b2ae-4d4f-9062-5d5dfa698ffe,lyft_line,Shared
+3.31,Lyft,1543442528088,Northeastern University,North Station,7.0,1.0,c78f5606-db7e-4ed2-8733-ea3cb10bfb83,lyft_line,Shared
+2.38,Lyft,1543299503430,Northeastern University,Theatre District,7.0,1.0,235d65eb-6ccc-410e-90c3-0f431570e28d,lyft_line,Shared
+4.37,Lyft,1543560175911,Financial District,Fenway,7.0,1.0,ba7f66a5-c983-460d-95c2-f829d855fb04,lyft_line,Shared
+1.74,Lyft,1544837407514,South Station,West End,5.0,1.0,3fd991d1-f8fb-472a-b3fe-59cf3be89fc0,lyft_line,Shared
+2.46,Lyft,1545054906527,Fenway,Beacon Hill,7.0,1.0,b4cd52f6-3692-4c01-ad54-3f3073c222e3,lyft_line,Shared
+1.05,Lyft,1543495982389,Financial District,Haymarket Square,5.0,1.0,86b43382-1b52-4ab3-9f5b-18c4f779150e,lyft_line,Shared
+1.16,Lyft,1543683782404,Theatre District,South Station,3.0,1.0,3759b9c9-ce3f-425d-9d74-b699ab5c811f,lyft_line,Shared
+3.31,Lyft,1544733616273,Back Bay,South Station,5.0,1.0,f9f92683-dd4f-4f5f-8678-5a918baf607f,lyft_line,Shared
+3.47,Lyft,1543419487897,Back Bay,North End,7.0,1.0,4fd9bc40-0ace-441f-95ff-cd6b99400a48,lyft_line,Shared
+0.58,Lyft,1543451527882,West End,Haymarket Square,5.0,1.0,002ddfa4-7a88-420f-a285-f6d43997caa8,lyft_line,Shared
+0.53,Lyft,1543555075821,North Station,Haymarket Square,5.0,1.0,f8242ebd-96af-4bcd-872a-54cb70ef63ce,lyft_line,Shared
+3.23,Lyft,1543834086448,Fenway,North Station,7.0,1.0,1f3ce011-3c61-497e-b0c4-b6bbfbd2919b,lyft_line,Shared
+1.4,Lyft,1544675402568,Fenway,Back Bay,5.0,1.0,1dc442d3-b8df-43c2-8cc1-116f68fbb852,lyft_line,Shared
+2.81,Lyft,1545001203641,West End,Northeastern University,7.0,1.0,14376d21-79f4-4a46-ac44-65da92b4e083,lyft_line,Shared
+1.53,Lyft,1543455820004,Theatre District,North End,5.0,1.0,6f1ea93f-7769-48d4-8c82-77b2674c00bd,lyft_line,Shared
+1.06,Lyft,1545099610156,Northeastern University,Back Bay,7.0,1.0,e39d64ea-b32e-4f51-bcec-6504bd0be5c0,lyft_line,Shared
+2.45,Lyft,1543823881916,Beacon Hill,Fenway,7.0,1.0,e11c2d42-f1d2-465a-b827-0c5e9ae58788,lyft_line,Shared
+0.65,Lyft,1544832912636,West End,Haymarket Square,5.0,1.0,f655fb4d-729a-4b9d-9382-8023f9dd8600,lyft_line,Shared
+3.54,Lyft,1543552382225,North Station,Boston University,7.0,1.0,80301338-47f6-45e9-b5ca-74c402024b18,lyft_line,Shared
+3.35,Lyft,1545002409075,Northeastern University,North Station,7.0,1.0,22844fa1-96fa-4abc-a815-edde5d25bac7,lyft_line,Shared
+1.84,Lyft,1543540982822,Beacon Hill,North End,7.0,1.0,239f0c5a-ac83-41fd-a5c9-559cc283cbb4,lyft_line,Shared
+1.07,Lyft,1543880284023,Theatre District,South Station,5.0,1.0,b5070273-520e-4ead-8b88-f79d31343ae8,lyft_line,Shared
+2.8,Lyft,1543634584301,West End,Fenway,7.0,1.0,806268d7-e706-447a-a31c-afae34f12d79,lyft_line,Shared
+2.01,Lyft,1543807681535,Theatre District,Northeastern University,7.0,1.0,2ecc8052-3ecf-4a81-9cf3-883469e6ed17,lyft_line,Shared
+0.65,Lyft,1543455128241,South Station,Theatre District,5.0,1.0,c9391159-fedb-4643-8e44-f7c12c34fa78,lyft_line,Shared
+1.14,Lyft,1543233549594,Financial District,North End,3.0,1.0,9396ac53-93a9-490e-9d28-2b9e9ac4d6eb,lyft_line,Shared
+1.13,Lyft,1543349903560,Financial District,North End,3.5,1.0,fffac19e-067e-45bc-b229-bf0a5e9369d4,lyft_line,Shared
+1.44,Lyft,1544866509550,Boston University,Back Bay,7.0,1.0,1b0bc564-f239-4e6a-aba9-5a26987a1039,lyft_line,Shared
+3.17,Lyft,1543403467793,Boston University,Theatre District,7.0,1.0,5b7ce9f4-bfa1-4aa9-9176-f1b4b63f0933,lyft_line,Shared
+1.01,Lyft,1545068707974,North End,Financial District,5.0,1.0,f5e9b767-9394-413c-b641-a05cf3ccdcfa,lyft_line,Shared
+2.95,Lyft,1543771378464,Northeastern University,Theatre District,7.0,1.0,6c861c69-8641-4fa9-8811-536506e9c32e,lyft_line,Shared
+2.39,Lyft,1543900079488,South Station,Beacon Hill,3.5,1.0,f9a26152-5528-42b3-b605-a805c9048a47,lyft_line,Shared
+2.35,Lyft,1543770478013,Boston University,Beacon Hill,7.0,1.0,664f9db4-8b55-4377-8c1c-4f666ed611b6,lyft_line,Shared
+1.48,Lyft,1543851183786,Back Bay,Fenway,5.0,1.0,5c2b2f6a-35e7-4352-a7ff-34a43d4a3db2,lyft_line,Shared
+2.57,Lyft,1543309402224,Beacon Hill,South Station,7.0,1.0,41f47101-0b78-4a0d-a4a9-9e1af77b4ce8,lyft_line,Shared
+3.43,Lyft,1543326863357,Northeastern University,Financial District,7.0,1.0,8ac39148-e917-4bb1-b143-3a4d79bf4c8f,lyft_line,Shared
+0.56,Lyft,1543429208387,North Station,Haymarket Square,5.0,1.0,2a3b31d2-dbf4-42d9-8e22-b049c2b90f92,lyft_line,Shared
+1.04,Uber,1543313183654,Financial District,North End,16.0,1.0,2d695a31-26d8-4c80-b90a-bc946dfab039,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+0.56,Uber,1543752182018,Haymarket Square,North Station,15.0,1.0,30b9634b-89dc-4a04-adff-a6cc35ea46f8,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+4.48,Uber,1543644780325,Fenway,Financial District,31.5,1.0,4f5801bf-83d2-4fc8-8b16-b65fd85dc426,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+1.8,Uber,1543891075983,Northeastern University,Theatre District,19.0,1.0,d9a4a1d5-5a89-484c-a801-e33fe163ee45,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+1.25,Uber,1543763582175,Haymarket Square,Financial District,15.5,1.0,2a5783e5-85a8-4233-9436-78783362aa40,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+1.21,Uber,1544855711298,North End,Financial District,16.0,1.0,1922af94-9699-4590-8641-672be33b7fac,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+0.63,Uber,1543459267913,Financial District,South Station,16.0,1.0,0b6e729a-9ab5-4166-b6cd-c198f793946d,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+1.04,Uber,1544831403890,Financial District,North End,16.0,1.0,53e96fac-a3f9-4f77-9e0e-52284424e795,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+2.14,Uber,1543341622630,South Station,West End,19.5,1.0,cb11e7a9-1c47-425b-b4ae-d8046feaf423,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+1.16,Uber,1543248129907,West End,North End,17.5,1.0,dc539ecb-6d78-4f6d-9add-96190eb42b6e,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+0.65,Uber,1543405884512,Financial District,South Station,16.0,1.0,bd3ffab9-5723-41d1-9b5a-601d5780ebe8,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+1.7,Uber,1544781009437,West End,South Station,17.0,1.0,b600c9fa-f1b9-4ba2-b056-ed246e6fe112,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+3.22,Uber,1543534675925,North Station,Northeastern University,22.0,1.0,6d9a6ea5-e29a-4243-b6ba-2836d6c6ac15,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+0.54,Uber,1543663684915,Financial District,South Station,16.0,1.0,5c76dd8e-2981-4231-92d9-6f81468609c1,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+1.41,Uber,1543515784511,Boston University,Back Bay,17.0,1.0,82de9790-89a8-4a95-8c52-68cbce7bbded,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+0.39,Uber,1545066314222,South Station,Financial District,16.0,1.0,60c48f71-860d-4cbf-9a83-72bdc52ee51d,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+0.54,Uber,1543295723732,Financial District,South Station,15.0,1.0,77746877-ecd2-4218-b787-b556c84bd396,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+1.23,Uber,1543626481100,Haymarket Square,Beacon Hill,16.5,1.0,44b8a124-d577-44ea-b298-8f568906b32d,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+1.5,Uber,1545102012475,Back Bay,Fenway,18.5,1.0,921b043c-94d3-42f3-b4ec-1416780b1de8,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+1.57,Uber,1544724910887,North End,Theatre District,15.0,1.0,4b4dd73e-704d-46de-81f0-37db8d35ef83,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+2.32,Uber,1544874911026,Fenway,Beacon Hill,22.0,1.0,163797d7-3d0a-45e9-82b5-bc29725bdcfa,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+1.46,Uber,1543597978887,Beacon Hill,North End,16.0,1.0,dc3724b2-ff88-45bf-9545-6c496de0c700,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+3.08,Uber,1543705679081,Beacon Hill,Northeastern University,23.0,1.0,34f746d3-461a-4ea8-be8e-67e13bcf2383,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+2.32,Uber,1544842205959,Haymarket Square,Back Bay,23.5,1.0,b357aaae-cc8f-4e8e-a8a0-759a2d7c3d47,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+2.66,Uber,1543490583227,Theatre District,Fenway,21.5,1.0,a04e1f97-6ae6-4134-a01a-73a3ec5f2ad6,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+2.72,Uber,1544817310745,West End,Fenway,21.0,1.0,67a045d8-7880-475c-b69d-820ed928660b,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+3.01,Uber,1543473533168,Boston University,North Station,23.0,1.0,048483b8-133a-492a-aaf0-317bca18b4be,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+0.55,Uber,1544969403610,South Station,Theatre District,15.5,1.0,c652f649-0249-40b7-802d-6a64d6d9e4b1,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+7.46,Uber,1544835614369,Northeastern University,Financial District,38.5,1.0,aa3119d0-5add-404b-b0fa-47aa4d0a7462,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+3.01,Uber,1545073803597,Boston University,North Station,26.5,1.0,4daddcff-d55c-4309-b228-2eaf41d3e3af,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+1.08,Uber,1543350263702,North End,North Station,15.0,1.0,570a0b2b-8097-483d-a22c-005af31acbb6,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+2.61,Uber,1544919011164,Beacon Hill,Northeastern University,21.5,1.0,3c353726-bae3-4143-b82b-0b3a3b960c36,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+5.56,Uber,1543703885209,Boston University,Financial District,34.0,1.0,4736c3a2-62ac-4c0b-8994-d241e32d60de,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+1.89,Uber,1544796619994,West End,South Station,18.0,1.0,75eb6430-b047-4ab8-bed8-18fef41bd5eb,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+4.48,Uber,1544971809130,Fenway,Financial District,28.5,1.0,ff9b43e9-689e-4357-be7f-090c1120ae22,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+1.08,Uber,1544883305387,North End,North Station,16.0,1.0,2edf443b-b73d-44da-8367-4937b6d36fe2,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+1.08,Uber,1544877603991,Northeastern University,Back Bay,14.5,1.0,bf43175c-4d33-4def-a78a-37b517537e78,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+4.74,Uber,1543347385303,Financial District,Boston University,34.0,1.0,ce6afd0e-295c-4d63-860f-8b5c57080576,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+3.05,Uber,1545136507801,Fenway,North Station,23.0,1.0,6e2de09f-9499-474f-860e-1079ed02bf4d,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+2.8,Uber,1543871584281,Boston University,West End,25.0,1.0,5c553e01-c324-479a-bed4-8594acd83e9a,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+0.91,Uber,1543475280793,Beacon Hill,Haymarket Square,15.0,1.0,f12c0f0b-72a4-4826-99a8-4acb4c5e38b2,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+7.2,Uber,1543527486631,Financial District,Boston University,44.0,1.0,8b396d10-79a8-4612-ac0c-541b97b42df4,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+2.8,Uber,1543432268190,Boston University,West End,24.0,1.0,3d6f99be-379c-41c9-ad6b-821265f43b48,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+4.72,Uber,1543290862142,Financial District,Boston University,29.0,1.0,7a46bc2e-d2e7-46f3-8bdd-be234b5a0710,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+1.39,Uber,1543571881753,North End,Beacon Hill,17.0,1.0,a6cb4931-c5f7-406d-807f-a3c3760cdcb1,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+1.64,Uber,1545058512438,Back Bay,Northeastern University,15.0,1.0,cb14ef6e-3d27-444e-bcda-4b4c6becc4e5,6c84fd89-3f11-4782-9b50-97c468b19529,Black
+2.8,Uber,1544870705978,Boston University,West End,32.0,1.0,79126478-6dbd-435e-99d1-1c8c6e42c733,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+1.46,Uber,1543630986959,Beacon Hill,North End,26.0,1.0,bcd531be-5b0c-4285-861a-d9f6179ce781,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+0.62,Uber,1545089406922,West End,Haymarket Square,26.0,1.0,ed080abc-80d2-4647-a4a4-b15db68ccecc,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+2.8,Uber,1544750711646,Boston University,West End,33.0,1.0,ccc2ad20-2b00-48c0-9a8b-739fcad9ea87,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+2.22,Uber,1543722483648,Theatre District,Fenway,29.0,1.0,56b40dd7-6207-43b5-89cd-d461a0438c38,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+1.41,Uber,1543232829618,Theatre District,North End,29.5,1.0,08bb2ea8-566d-425c-a900-60166ee748a8,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+4.44,Uber,1543288704118,Boston University,Financial District,42.5,1.0,9cc0ad0c-ed4d-40fe-bbc7-18b827ebba7a,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+2.84,Uber,1543462462333,Fenway,West End,32.0,1.0,a07621dc-613c-4738-b100-3d4abce60a67,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+1.97,Uber,1545144906690,Northeastern University,Beacon Hill,29.5,1.0,f6fba152-c38c-42dc-9a4a-1f54c3672c41,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+2.14,Uber,1543408283412,South Station,West End,28.5,1.0,4c1b5c85-a32d-45eb-8e79-062e7171452b,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+2.66,Uber,1543276634676,Theatre District,Fenway,32.5,1.0,047f706c-b606-4461-835f-942142a63dbf,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+1.5,Uber,1545043808901,Back Bay,Fenway,25.0,1.0,8d51e7a2-6cbf-4f2f-b394-b2e8d186fad9,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+1.39,Uber,1543729382749,Boston University,Back Bay,27.5,1.0,0422a820-efb4-42bc-af25-0147ea2f5998,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+2.84,Uber,1543358182773,Fenway,West End,29.5,1.0,27233f7c-0286-4a08-a197-bafb44a56260,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+1.16,Uber,1544890803859,Theatre District,Haymarket Square,26.0,1.0,707af1dd-c3d8-4b51-9ab0-092e9fa22ed7,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+1.16,Uber,1543887482900,Theatre District,Haymarket Square,26.5,1.0,fe48f961-bc87-4536-96c3-6302a6ed6f2a,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+1.36,Uber,1543729077799,Haymarket Square,Beacon Hill,27.0,1.0,da732a5f-097a-4d80-9311-1ea7c85ae2a9,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+4.72,Uber,1544838908944,Financial District,Boston University,41.0,1.0,5efc70a7-047d-47e0-969b-43a4828b4df5,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+1.03,Uber,1543295184078,North Station,North End,27.5,1.0,e42d403a-e854-476d-a76a-ba6b57602945,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+2.46,Uber,1544925303656,Beacon Hill,Fenway,28.5,1.0,199ad91a-ce17-4f9d-a5c3-56351134f67e,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+1.34,Uber,1544400256295,Fenway,Back Bay,26.5,1.0,39237424-c281-4a56-ae81-5270a6fcfa5f,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+3.01,Uber,1544832303981,Boston University,North Station,36.0,1.0,fd255b02-0269-404b-b9ce-a04f9b271d23,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+3.08,Uber,1543442320049,Beacon Hill,Northeastern University,32.5,1.0,844f591d-de2c-4eb0-a871-a7c567a951cc,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+3.07,Uber,1543452520439,North Station,Fenway,34.0,1.0,399cceb9-2324-494b-8fcb-add10861f646,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+1.63,Uber,1543796283227,North End,Theatre District,27.5,1.0,48a467f5-bfa3-42aa-a415-a154161b8eca,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+0.49,Uber,1543807982561,North Station,Haymarket Square,26.5,1.0,e7eb3d8c-4839-43ed-a75f-d64626e14d4a,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+2.86,Uber,1545045607208,West End,Northeastern University,33.0,1.0,0d29b4a0-639c-4953-97b2-a8e68368c5b9,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+5.56,Uber,1543443607292,Boston University,Financial District,49.0,1.0,0086a76b-4f23-41b2-af90-9763d7341478,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+1.57,Uber,1544409310295,North End,Theatre District,28.5,1.0,9016aa74-4108-471c-a14e-ef40c98c04cd,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+1.04,Uber,1543893776054,Financial District,North End,26.0,1.0,96c1893c-d160-4491-9071-497fd122b80c,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+2.48,Uber,1543810083212,South Station,Beacon Hill,29.5,1.0,c26b28ef-77c7-4f7c-ac43-bcbe9177d8b9,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+1.61,Uber,1543305982419,Haymarket Square,Theatre District,26.0,1.0,d77a0f8b-4168-4a4c-bfdb-3fe65f316ff5,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+1.46,Uber,1543637279514,Beacon Hill,North End,28.5,1.0,7329e58c-1dd7-45b7-85b8-763bfbd9c2ab,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+0.99,Uber,1544710808937,Financial District,Haymarket Square,27.0,1.0,33648add-e6e4-4333-8ffd-048dc9947d4c,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+2.32,Uber,1543619582419,Fenway,Beacon Hill,26.0,1.0,53359191-6455-42f3-bd93-7fff732f1986,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+1.53,Uber,1543493583044,Beacon Hill,North End,26.0,1.0,7485406e-ca47-4170-87f6-08eb467300b1,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+1.08,Uber,1543454948136,North End,North Station,26.0,1.0,85f63266-9948-4e63-973d-1d056a37000b,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+2.48,Uber,1544995210596,South Station,Beacon Hill,28.5,1.0,1cf04c91-2c09-48fa-b3db-fa4923e5fbd6,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+1.41,Uber,1543585377566,Theatre District,North End,27.5,1.0,b5e09b66-a916-4a95-b6d1-cb43c0160313,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+1.8,Uber,1543415348305,Northeastern University,Theatre District,28.5,1.0,b79886a5-0ae2-4b55-9fc5-0fa685bfea6d,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+1.34,Uber,1543463047699,Fenway,Back Bay,23.0,1.0,a9594a40-3477-4738-9ba8-98429b8e1297,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+7.2,Uber,1544845511783,Financial District,Boston University,56.0,1.0,ce14b6d0-6d72-4b25-8f9b-6e21695021cd,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+1.56,Uber,1544672110934,Back Bay,Boston University,26.0,1.0,aa4d4e5a-1155-4ee1-b012-6b6e1ceb40ed,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+2.2,Uber,1543440728465,Theatre District,Northeastern University,27.0,1.0,bdde076e-86c9-4657-81b0-fd7288e34bfa,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+3.04,Uber,1543314802105,West End,Boston University,31.5,1.0,cb562b19-ba2c-4ccb-a82f-199a5113d64f,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+1.63,Uber,1545152708175,West End,South Station,26.0,1.0,e7f5c8ca-44ba-4646-9c51-1e49ff9daa39,6d318bcc-22a3-4af6-bddd-b409bfce1546,Black SUV
+0.49,Uber,1544962508458,North Station,Haymarket Square,,1.0,9903d728-88e0-422f-ab10-1b6ec8bbcb14,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+4.72,Uber,1543308683491,Financial District,Boston University,,1.0,7025554e-99d1-4db2-96f5-17141e16c123,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+1.3,Uber,1543543081453,Theatre District,South Station,,1.0,bbd3cb0a-fbd1-4056-85a2-a453ca4a020a,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+3.3,Uber,1543527782483,Northeastern University,Financial District,,1.0,cc0ee10c-692b-43b1-b863-f02ca9b18b04,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+2.22,Uber,1543722483648,Theatre District,Fenway,,1.0,dabb94e7-613d-4afe-8292-0bd3dac16a76,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+4.48,Uber,1544685005188,Fenway,Financial District,,1.0,d028d539-f4a8-452a-9f00-cd2b88de15ef,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+0.72,Uber,1545130809543,Haymarket Square,West End,,1.0,a3dd59c6-a02e-4db4-96a9-aca6eff5fb2e,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+0.49,Uber,1543478576948,North Station,Haymarket Square,,1.0,2e0a145c-127f-4955-b7eb-0e39fa647ae8,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+0.91,Uber,1544757608483,Beacon Hill,Haymarket Square,,1.0,320282e9-850e-4f3d-add4-d6592de02a8b,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+2.14,Uber,1543408283412,South Station,West End,,1.0,b67f91a4-0ef5-4ca2-a590-5292489ecb4c,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+2.84,Uber,1543410847996,Fenway,West End,,1.0,09d19ee9-a077-4e37-aa8c-1bea8906d86e,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+3.2,Uber,1544900711787,Northeastern University,West End,,1.0,abbdfeb5-d327-4388-93ad-bba8c16e98e1,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+1.39,Uber,1545000311665,Boston University,Back Bay,,1.0,88a62c37-84bf-4efd-bfb5-54295043f6c6,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+2.46,Uber,1543720983859,Beacon Hill,Fenway,,1.0,efb253df-1576-4150-93d5-e7d4986075a2,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+0.91,Uber,1545055515877,Beacon Hill,Haymarket Square,,1.0,ccd03bc2-0b92-46c0-9c1f-3bcc1ca257f1,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+1.3,Uber,1543587784123,Theatre District,South Station,,1.0,1715369f-e30b-4c32-a567-3396453045f6,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+0.91,Uber,1544950208643,Beacon Hill,Haymarket Square,,1.0,063cc720-9e13-4bf6-8711-6103316c4fb3,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+0.63,Uber,1544719805090,Financial District,South Station,,1.0,9d80027a-098e-4e1f-9557-83863d7b8df8,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+0.49,Uber,1543633084189,North Station,Haymarket Square,,1.0,365744ec-e1f6-4c9e-8ae5-0dcce5c9192a,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+4.48,Uber,1543698179115,Fenway,Financial District,,1.0,fe002811-f11d-4b0d-a2ce-15a43d6a6495,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+2.34,Uber,1543491781690,Back Bay,North End,,1.0,be3d45ed-5f79-490d-845b-498d27cfc1d3,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+2.04,Uber,1543855982672,Back Bay,Haymarket Square,,1.0,06753d7a-3703-4b1e-b832-cc5f2d44ee1a,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+1.97,Uber,1544977207339,Northeastern University,Beacon Hill,,1.0,9eef87b6-c168-43c1-920c-a7cb35d65cf8,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+3.22,Uber,1544973008360,North Station,Northeastern University,,1.0,498e22a5-c530-4780-b67b-8d9f5188510a,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+0.39,Uber,1545051912032,South Station,Financial District,,1.0,0d9deec4-f127-4efb-931b-245a4306fb71,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+4.48,Uber,1544814312286,Fenway,Financial District,,1.0,15257acd-62c2-4312-8ad3-7145e4ecbcfa,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+2.62,Uber,1544856008855,Boston University,Theatre District,,1.0,445c7066-19b7-478f-862e-e64010b06a41,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+2.66,Uber,1545149103869,Theatre District,Fenway,,1.0,1948b189-258e-448a-9b23-dca3d42d1cc9,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+1.64,Uber,1545131110657,Back Bay,Northeastern University,,1.0,490d91ca-0ddd-43e3-9fd5-d2c143a6dbe5,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+2.79,Uber,1543272670935,Beacon Hill,Boston University,,1.0,2e248f31-f54d-44fa-bfaf-fdcd6fc69ce8,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+1.08,Uber,1543795680272,North End,North Station,,1.0,fc54b5f6-70ae-4eaa-ab73-74249cdbcbc6,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+3.22,Uber,1543827480295,North Station,Northeastern University,,1.0,e2e30a85-c092-4423-96c2-0c8358df3733,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+1.57,Uber,1543533190598,North End,Theatre District,,1.0,8cb252a5-d876-4601-8630-438f78c37f38,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+3.61,Uber,1543470783815,Back Bay,North End,,1.0,f75051d1-7da7-4782-8bfe-a89fcd73557e,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+2.86,Uber,1543651681796,West End,Northeastern University,,1.0,1de4b4b2-82db-4816-bd57-331cd6b4dc69,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+4.48,Uber,1545073503608,Fenway,Financial District,,1.0,f819d6e1-4586-4cfa-8cec-4362f1554576,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+3.07,Uber,1544708109793,North Station,Fenway,,1.0,757b40d2-dc51-40f4-a65c-2cb3423625af,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+0.72,Uber,1543457467988,Haymarket Square,West End,,1.0,dfaecb4e-415f-4a1d-ae19-68c61b1c5346,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+2.66,Uber,1543403648164,Fenway,Theatre District,,1.0,128ef5c9-93fb-4249-b538-f7e346c918d8,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+2.86,Uber,1543493284783,West End,Northeastern University,,1.0,076b3ddf-04c6-4d1a-9ab0-ccf76ae80498,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+2.12,Uber,1543613578872,South Station,North Station,,1.0,6b7a959f-8a05-49b4-a834-d6b6b1f9f708,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+1.04,Uber,1544928012979,Financial District,North End,,1.0,317f8d83-2bdf-42dd-a5d7-149bdc6bc376,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+4.48,Uber,1543694282324,Fenway,Financial District,,1.0,443ea633-426a-41c7-a2f6-f17e4c5da5a6,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+1.7,Uber,1545153008730,West End,South Station,,1.0,6b8794da-b77e-4087-8ab1-5618f5902eee,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+2.61,Uber,1544980807660,Beacon Hill,Northeastern University,,1.0,9ce44546-8c9c-4c68-b541-f2f1e60e2f98,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+3.3,Uber,1543414807983,Northeastern University,North Station,,1.0,deabf1f4-df31-4e34-9a0e-77e2cc881234,8cf7e821-f0d3-49c6-8eba-e679c0ebcf6a,Taxi
+4.4,Uber,1543453721183,Financial District,Fenway,10.0,1.0,329553ba-ddeb-4267-9778-9c6d1ee594ec,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+4.44,Uber,1543878177375,Boston University,Financial District,12.0,1.0,8af002c8-251b-4ab0-b700-08e4a51697a4,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+2.98,Uber,1543845476657,Theatre District,Boston University,7.5,1.0,4f1569bb-0bff-4e93-ac5e-317ddd2d6553,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+2.84,Uber,1543461788185,Fenway,West End,9.0,1.0,7190ebb5-e86b-4c64-9649-2c2d9c9e9b68,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+1.44,Uber,1544861410208,Boston University,Back Bay,8.0,1.0,db10d2cc-43f0-448d-b730-d479336e347d,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+0.58,Uber,1545066903482,South Station,Theatre District,7.5,1.0,dca1770e-9627-4573-88aa-7bc0c5344efb,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+1.64,Uber,1545012011061,Back Bay,Northeastern University,7.0,1.0,fdb7e20c-6273-4cde-95c9-d7ea61586d9f,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+3.79,Uber,1543295363840,Financial District,Northeastern University,9.0,1.0,aace3856-0a0b-4c24-aed5-69e1fc2572bc,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+2.46,Uber,1543606385537,Beacon Hill,Fenway,12.5,1.0,bf5b5dbc-f1fb-442c-9ea1-e04afe10f40b,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+4.48,Uber,1543601882095,Fenway,Financial District,9.0,1.0,587b2a7f-6ff8-4141-a13a-a5481f7ae68c,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+1.03,Uber,1543558976089,North Station,North End,6.5,1.0,24c5103c-38f9-4944-940a-6c0968ec6283,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+1.46,Uber,1543653779043,Beacon Hill,North End,8.5,1.0,914f6f3f-d576-4d66-a6b8-8195aa71de64,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+1.8,Uber,1544757311913,Northeastern University,Theatre District,8.0,1.0,eb34dcde-8056-4d39-8296-11f16ffb6bac,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+1.8,Uber,1543402885874,Northeastern University,Theatre District,7.5,1.0,32c778e3-6771-4083-af11-43dafe82a13f,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+2.66,Uber,1543809782703,Fenway,Theatre District,9.5,1.0,5273b83f-0251-4f50-b5aa-95ebceaa69cd,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+1.08,Uber,1543310842332,North End,North Station,7.5,1.0,baec80a3-55ee-4997-b017-8205636287a0,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+2.96,Uber,1544825412049,Beacon Hill,Fenway,9.0,1.0,5cf529c7-c94c-4899-955a-7761c1ad00cb,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+2.78,Uber,1545088212919,West End,Boston University,11.0,1.0,b2cc6e70-8e71-485e-93d6-39632111e074,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+2.43,Uber,1543430483481,North End,Beacon Hill,10.0,1.0,9e3b8f63-d96e-4d8d-a5dc-fbed9c98823f,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+1.35,Uber,1543524781707,Haymarket Square,Beacon Hill,7.5,1.0,05a3c666-f695-4a44-a007-68c9074f96cc,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+1.34,Uber,1544923209344,Fenway,Back Bay,7.0,1.0,c2fdc5ec-6190-44a6-bbe9-5d69c757ab98,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+1.36,Uber,1543838876078,Beacon Hill,Haymarket Square,9.0,1.0,8bdceab7-29dc-4e99-9c90-5046b204cd66,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+0.88,Uber,1543518189663,Haymarket Square,West End,7.5,1.0,1a0486e0-0745-4fac-9317-a75cec743a67,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+1.25,Uber,1544910607051,Haymarket Square,Financial District,6.5,1.0,e505a7ba-f319-4e4a-b308-634167a3f937,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+1.22,Uber,1543263790496,West End,North End,6.0,1.0,81b6b99b-08b0-4c01-bd6d-a5bec0a164c1,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+1.8,Uber,1544737516132,Northeastern University,Theatre District,9.5,1.0,41cefbab-7291-4cee-bfa8-b6c7b64856e1,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+1.3,Uber,1543556576227,Theatre District,South Station,8.0,1.0,aa3776be-ed46-4886-bfe3-e51879a0acd4,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+5.56,Uber,1544789710325,Boston University,Financial District,13.5,1.0,6f19cfaf-4102-4b28-a843-cca2755b8381,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+1.11,Uber,1543755478921,West End,North End,7.5,1.0,290ef1ea-5160-4815-841e-9bab0d8c298a,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+4.4,Uber,1543310842392,Financial District,Fenway,9.5,1.0,dd6e82ba-2531-48c8-bbd8-bee06bd12373,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+1.25,Uber,1543411568077,Haymarket Square,Financial District,11.0,1.0,f8beae07-fba9-4fe4-aaf9-438753d90ae6,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+2.62,Uber,1544864712888,Boston University,Theatre District,7.5,1.0,b1d9037e-5a46-4938-8a7f-90ac2d8fd367,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+0.67,Uber,1544913906084,Haymarket Square,North Station,10.0,1.0,eed02a0e-6781-4ba1-9935-659123fb7b38,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+1.94,Uber,1543320743612,Theatre District,Northeastern University,8.0,1.0,885e8af8-84a6-44bc-9977-d30d783a5e3e,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+0.54,Uber,1544946910731,Financial District,South Station,12.0,1.0,b7762ae6-96e8-447a-ae04-bf022ad0ca0d,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+0.99,Uber,1545136511820,Financial District,Haymarket Square,6.5,1.0,2b11e358-c199-46dd-b783-4ca80cee2ffa,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+2.04,Uber,1543647176346,Back Bay,Haymarket Square,8.5,1.0,ae8e5732-3499-4a81-b1dd-6dce858b2f3d,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+2.8,Uber,1544971807012,Boston University,West End,11.0,1.0,ef6a8cb8-f585-4353-bbad-d43d771880ef,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+1.21,Uber,1543774985947,North End,Financial District,5.5,1.0,54bc797e-e191-4f74-ac5d-3103d06a03bc,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+2.84,Uber,1544988306777,Fenway,West End,7.5,1.0,669b4a0b-7eb2-484b-8495-d501ac6100b6,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+1.46,Uber,1543874279025,Beacon Hill,North End,10.0,1.0,eff0d61c-2dd4-45ac-9833-84de679cca6f,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+1.88,Uber,1545132914538,West End,South Station,7.0,1.0,1700d9dc-d292-48a7-9322-8063df79aab3,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+1.67,Uber,1543442619918,Haymarket Square,Theatre District,7.5,1.0,0c4af62d-f55f-4831-80a7-523684a20783,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+1.64,Uber,1544813115821,Back Bay,Northeastern University,6.5,1.0,85b43255-6005-45b9-904a-135d5a10a438,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+2.73,Uber,1543834981488,Back Bay,North End,9.0,1.0,5bf974ce-1d00-4b6c-8d07-7078aa7e163d,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+4.48,Uber,1545031805417,Fenway,Financial District,10.0,1.0,b6969c07-9392-4c64-b188-c42408567c30,997acbb5-e102-41e1-b155-9df7de0a73f2,UberPool
+2.32,Uber,1544725203682,Haymarket Square,Back Bay,9.0,1.0,381bd8d4-6ebb-4450-9cfb-8ba98cc834f8,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+2.48,Uber,1543340182220,South Station,Beacon Hill,9.5,1.0,302e0af6-9026-43b0-97c0-6dda0874a0d8,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+0.03,Uber,1543602483490,Boston University,Back Bay,7.0,1.0,57d483e5-7d2a-4a84-800c-4fca55c36aa1,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+1.57,Uber,1545090317878,North End,Theatre District,10.5,1.0,30f40551-8a3b-4e39-9432-6e97e0123b7b,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+1.51,Uber,1543808886096,Boston University,Back Bay,8.0,1.0,0dbcb60e-9100-4b0c-9434-19a4a6f9b9de,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+2.34,Uber,1544787014239,Back Bay,North End,10.5,1.0,a3ea5b91-a3ca-44fd-a1d4-b7184e89fb58,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+1.5,Uber,1543315162282,Back Bay,Fenway,7.5,1.0,2f3f49d8-5127-44ba-abb0-65dbdf5776dd,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+2.14,Uber,1543799576229,South Station,West End,7.5,1.0,fdeb5ef0-1a3e-45c6-845d-21f67ac64989,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+1.25,Uber,1545069011621,Haymarket Square,Financial District,7.5,1.0,e4ff2985-2c63-4541-b6aa-c95d1e48ae93,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+3.04,Uber,1543507986200,West End,Boston University,9.0,1.0,d25b3b26-8a96-4035-b837-687952fc9606,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+1.21,Uber,1543686483145,North End,Financial District,14.0,1.0,beae3bb3-2975-45c3-9f66-dcb5f0ad1c1b,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+1.8,Uber,1544877009606,Northeastern University,Theatre District,9.0,1.0,db9c3528-de8c-47f5-b78d-3ac2488ff714,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+2.33,Uber,1543463960772,North End,Back Bay,9.5,1.0,fbc2e4b7-7551-495e-8257-fa10a1d91cdd,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+2.67,Uber,1544902205654,Beacon Hill,North End,11.5,1.0,fb364a8d-8725-49fa-a635-1a02a91d7a9d,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+2.44,Uber,1543340182234,Northeastern University,Financial District,12.0,1.0,a523f009-a9c6-4bd1-b947-7f68420893dc,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+1.43,Uber,1544873107236,Back Bay,Haymarket Square,7.0,1.0,c3c4c4f0-b790-48ed-9abc-1ced83e94563,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+0.9,Uber,1545096306926,North End,North Station,7.5,1.0,bf4e4cf8-2bbe-49d5-89c7-24e362f6741f,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+2.74,Uber,1545027904189,West End,South Station,12.5,1.0,6ec9fbc0-63e5-477b-af95-34497aeba625,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+0.62,Uber,1544756103857,West End,Haymarket Square,7.5,1.0,39bcf913-81c5-43cd-a535-a81b5b994b60,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+3.44,Uber,1543677485508,Back Bay,South Station,9.5,1.0,aab1be48-d1b4-4de0-b981-ec64576e437b,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+0.39,Uber,1543490279356,South Station,Financial District,7.0,1.0,f264e822-43f0-40bd-ad76-e9dc5da2a8da,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+2.01,Uber,1543397675076,Theatre District,Haymarket Square,8.5,1.0,009df09b-9a25-4a3c-a738-8740ed4706c1,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+4.48,Uber,1545054908892,Fenway,Financial District,13.0,1.0,6d993128-7fb4-402e-9ddd-ccaf648567c0,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+1.3,Uber,1543789382192,Theatre District,South Station,7.0,1.0,7c00428e-66ef-4554-89c0-ab02fd8f3359,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+3.04,Uber,1543464859465,West End,Boston University,9.5,1.0,9a9ed4ce-0b9d-4bdd-aba2-84fb28c8d97b,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+1.41,Uber,1543732382624,Theatre District,North End,8.0,1.0,3a89f946-09af-4b0b-ac47-5b1ace7743b9,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+3.01,Uber,1543465777467,Boston University,North Station,11.5,1.0,bfb5538a-f9b5-4654-8929-c48c19c144f3,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+2.82,Uber,1543559578928,West End,South Station,11.5,1.0,94e003f8-c85d-44d2-8fa3-6bd59463e3f2,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+0.91,Uber,1544822105907,Beacon Hill,Haymarket Square,7.5,1.0,71e740d4-409c-437f-8e8c-6dac71936140,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+1.75,Uber,1544946605646,North End,Beacon Hill,10.0,1.0,73b260d3-0499-4208-9e56-09d6854c8ebb,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+1.03,Uber,1544994305376,North Station,North End,7.5,1.0,6d2e5d5f-65fc-4c0b-a9c5-9d315cc5fe71,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+2.77,Uber,1543519085366,Fenway,Theatre District,10.5,1.0,bde2b03b-cce5-47d0-a91e-e32023fa3748,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+1.3,Uber,1543230849960,Theatre District,South Station,9.0,1.0,d052be2d-eb0d-4cae-a24e-645ae9c96d24,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+4.41,Uber,1543358902761,Financial District,Fenway,13.0,1.0,909d4c1e-184d-4267-9cc8-edeea80d4eb4,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+3.05,Uber,1544996411968,Fenway,North Station,10.5,1.0,631e0f58-19fa-4113-acf4-4025cd4948a7,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+1.35,Uber,1544922009320,Haymarket Square,Beacon Hill,8.5,1.0,5c94c322-83de-4289-924d-ba806ce37064,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+1.21,Uber,1543437308221,North End,Financial District,8.0,1.0,57e1a8ce-cb87-4e27-a691-7aedf4395879,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+4.55,Uber,1544899508512,Financial District,Northeastern University,11.5,1.0,963e56fa-446f-47fd-90f3-c93724e455ac,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+3.44,Uber,1543445768364,Back Bay,South Station,10.5,1.0,59822797-4e0a-47cc-8171-7ffb0479de53,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+0.54,Uber,1543479784663,Financial District,South Station,6.0,1.0,71bda733-744d-43c6-8e8c-c6b5aeb75134,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+1.94,Uber,1543303281876,Theatre District,Northeastern University,8.5,1.0,a868bad1-1160-43b4-b92e-f4b53f3cd743,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+2.84,Uber,1544838007990,Fenway,West End,9.5,1.0,7be2be22-3b08-4e13-a1d0-3b0baffbf189,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+2.5,Uber,1543272609676,Beacon Hill,South Station,10.5,1.0,21b29a36-16a5-4217-9843-bf7386db0a39,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+1.61,Uber,1543543679018,Haymarket Square,Theatre District,9.5,1.0,68fee460-6d9f-4413-b0aa-ecca5d31892a,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+2.2,Uber,1544713212685,Haymarket Square,Back Bay,11.5,1.0,48d0486f-91de-4f9d-b69c-726d49d3e504,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+1.57,Uber,1543740788708,North End,Theatre District,8.5,1.0,fb91a19b-34e5-4806-b6bf-75a1a39aa77c,55c66225-fbe7-4fd5-9072-eab1ece5e23e,UberX
+2.88,Uber,1544719811566,West End,Northeastern University,21.5,1.0,aace8345-b552-42fc-b0e3-b3fbd104e602,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+2.29,Uber,1543515785022,North Station,South Station,14.0,1.0,7f31c44b-a243-4816-b3a1-0323f767c47c,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+2.62,Uber,1543571881041,Boston University,Theatre District,16.0,1.0,11ee3690-b86e-4079-9744-a9843e03199e,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+1.56,Uber,1544673903758,Back Bay,Boston University,14.0,1.0,285a042d-dfc1-40a7-a42b-6274d64ae7d5,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+1.34,Uber,1543681377972,Fenway,Back Bay,11.5,1.0,8dfd8657-5df4-452e-84e8-a14c0be83524,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+1.56,Uber,1543830176145,Back Bay,Boston University,13.0,1.0,5635873a-a8cf-46d8-af28-5e87d275d1ae,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+2.27,Uber,1543463588129,Boston University,Beacon Hill,15.0,1.0,5ebf0046-4ab1-4845-af4c-c32bba0b65d1,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+0.49,Uber,1543308682458,North Station,Haymarket Square,8.5,1.0,d020f481-9413-453a-baec-46c1c2d80bd2,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+3.04,Uber,1544685003741,West End,Boston University,17.0,1.0,54fcefac-351b-485a-87be-7d4eca7a1f32,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+2.66,Uber,1545049211645,Fenway,Theatre District,21.5,1.0,5f5a3297-92e5-4ed6-b609-309b470abe1e,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+0.91,Uber,1544887204965,Beacon Hill,Haymarket Square,10.5,1.0,f8564c90-e9ff-4b87-a47a-064d6b0b404c,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+1.64,Uber,1545074409154,Back Bay,Northeastern University,11.5,1.0,900d83f4-e01a-4eb6-8a5f-d3582813c317,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+1.41,Uber,1543419847846,Boston University,Back Bay,12.0,1.0,c0f9cc96-3f46-4553-944c-313c6aab0007,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+5.56,Uber,1543761481840,Boston University,Financial District,23.0,1.0,e3095393-389d-4bc2-8d7b-fac98d844791,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+0.39,Uber,1545054007488,South Station,Financial District,9.5,1.0,49d05520-9bf6-45c0-82c5-8fe949fdc20b,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+2.72,Uber,1543432987755,West End,Fenway,17.0,1.0,4c2572c1-e01a-441d-a37a-d06286fc011e,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+2.33,Uber,1544716203608,North End,Back Bay,18.0,1.0,948e7050-49fd-47e3-b5b1-41d8884e2cfc,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+1.89,Uber,1543799280324,West End,South Station,13.5,1.0,1e7d1c40-5085-4cbe-9490-20f6602fcbe7,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+1.64,Uber,1543282223463,Back Bay,Northeastern University,12.0,1.0,d0fe1407-6daf-4563-8a25-bb0a6b00841c,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+2.12,Uber,1543360163549,South Station,North Station,17.0,1.0,54fd508f-8ea3-4cf4-87ef-f1d5cbb9cf3d,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+2.61,Uber,1543518486553,Beacon Hill,Northeastern University,16.0,1.0,af482982-fea1-41df-9d83-d8f4bd6a38e2,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+2.29,Uber,1545126008845,North Station,South Station,15.0,1.0,457edd56-7220-4c63-b442-2f921bd280fa,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+1.97,Uber,1544978705219,Northeastern University,Beacon Hill,13.5,1.0,0cfda680-02ef-4a89-b9ea-034336530cc2,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+1.64,Uber,1543436588161,Back Bay,Northeastern University,13.0,1.0,fa255a08-a479-48e0-a493-15fde68f7d3f,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+1.79,Uber,1543314801873,Beacon Hill,North End,16.0,1.0,7da0f701-a5a8-40d3-9aa2-b9b0c4b763a6,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+4.72,Uber,1543824181912,Financial District,Boston University,23.0,1.0,6e0b5680-2d3d-4c23-8e22-e78649886342,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+1.7,Uber,1545081905355,West End,South Station,15.5,1.0,76d0055b-ce30-4ef2-9b12-880fa2e21870,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+2.81,Uber,1543298602354,Theatre District,Northeastern University,15.0,1.0,9aac7c64-2f80-469d-9218-3fbe3cdcd692,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+1.6,Uber,1545114009214,Back Bay,Fenway,14.0,1.0,1510acba-0fca-47a5-8c53-0458c3eacce4,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+1.22,Uber,1544796007822,West End,North End,18.0,1.0,90a043d6-5b27-4761-93b9-9e00c52a67cd,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+0.55,Uber,1544750707592,South Station,Theatre District,9.5,1.0,bb3ce6ec-3654-44ba-8409-908312b07347,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+1.04,Uber,1543243089863,Financial District,North End,13.0,1.0,0aa05f7c-6413-4f42-b4d2-6e2af240e468,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+2.2,Uber,1543425788172,Haymarket Square,Back Bay,17.5,1.0,9bc89d90-6835-43c4-a76c-bbb7f27c73f6,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+1.28,Uber,1544871309861,Theatre District,South Station,12.0,1.0,e03b10ef-0c86-499e-a76f-29e97415fb72,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+1.45,Uber,1543252449594,Boston University,Back Bay,18.0,1.0,540ae8d3-62bf-49c8-97fe-08604aae017a,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+1.53,Uber,1543493583044,Beacon Hill,North End,13.5,1.0,076c28de-9589-4e81-a027-188d49ffba0b,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+2.72,Uber,1543562882429,West End,Fenway,16.0,1.0,34d898a2-d458-40c9-ba30-0b23308ecf7d,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+1.44,Uber,1543295362274,South Station,West End,15.0,1.0,5006204e-ac7e-4295-99cf-7065e57f5e53,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+3.1,Uber,1545115212545,North Station,Fenway,22.5,1.0,9353313b-a54f-4906-afa0-7e259439e633,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+1.8,Uber,1544830203764,Northeastern University,Theatre District,15.0,1.0,0ad7b11b-89c4-46d0-9b38-75de6c32cf37,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+3.08,Uber,1544901012952,Northeastern University,West End,16.5,1.0,e68fdf7d-4bce-431a-8841-cabdb1d5163e,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+1.41,Uber,1544398108326,Theatre District,North End,11.5,1.0,bc0a4b68-d917-4c31-9a29-862c60491bcc,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+1.56,Uber,1544687706784,Back Bay,Boston University,14.0,1.0,08f3e75f-ee78-42d1-bf9f-a8a9e8b898fc,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+1.44,Uber,1543226349959,Boston University,Back Bay,15.0,1.0,154b7091-31b0-4b96-b62d-e6a6841f4309,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+1.21,Uber,1543818185359,North End,Financial District,21.0,1.0,b5422de3-de94-4a76-bed0-d7ca979876c8,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+2.29,Uber,1543685882647,North Station,South Station,14.0,1.0,aad74558-32c4-4a4d-865d-8acd72dff682,6f72dfc5-27f1-42e8-84db-ccc7a75f6969,UberXL
+3.05,Uber,1543756082481,Fenway,North Station,11.5,1.0,a3b810e6-7688-45a3-90df-e44b99ccfd9d,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+1.25,Uber,1544728510380,Haymarket Square,Financial District,7.5,1.0,4e489a91-727b-444f-b7e5-eaaffcfc3bda,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+1.56,Uber,1543797185144,Back Bay,Boston University,7.5,1.0,9b776469-ee32-4e59-84da-f91600a1d958,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+1.08,Uber,1543734476183,North End,North Station,8.0,1.0,abc445c7-1698-44fe-9437-c1754335b052,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+0.56,Uber,1545117910501,Haymarket Square,North Station,7.0,1.0,2089eedf-4c88-49c3-bf00-a73ea8b1c8aa,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+5.56,Uber,1544985910425,Boston University,Financial District,15.0,1.0,571f89cd-8357-4e6f-a0eb-c2878c10b17a,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+2.72,Uber,1544842505214,West End,Northeastern University,9.0,1.0,b9b50fd1-ebbb-4cd5-a17d-b5f2ac59ced7,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+2.8,Uber,1543805882209,Boston University,West End,11.5,1.0,e74139f2-069c-493e-aea1-153f0c5ff4a4,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+1.44,Uber,1545001505779,Boston University,Back Bay,8.0,1.0,6895ae2e-c522-4be7-bf42-3c406d6f633b,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+2.27,Uber,1543744384682,Boston University,Beacon Hill,9.5,1.0,baa6830b-ffd7-4ff1-bd91-76a5b316d150,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+3.42,Uber,1544856611212,Northeastern University,North Station,10.5,1.0,859444a0-5fc6-4a84-af85-cfaebba63b07,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+6.91,Uber,1543521480628,Financial District,Northeastern University,26.5,1.0,b762f03c-71f2-47d2-949b-70414510676c,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+1.89,Uber,1543763581681,Back Bay,South Station,9.5,1.0,74464313-ad2a-4a9c-8bbd-f135ddee3046,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+1.07,Uber,1545133205378,Financial District,North End,9.0,1.0,6a26c57c-cd1d-4705-bbed-dbb55a0ee296,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+3.01,Uber,1543777380539,Boston University,North Station,10.5,1.0,b8928f36-c720-4623-bd07-9250563d7496,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+1.41,Uber,1543657076781,Theatre District,North End,8.5,1.0,2ad67564-5569-4939-91c3-d6c568ce79f9,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+1.36,Uber,1544808004370,Haymarket Square,Beacon Hill,9.5,1.0,33e13503-07f0-428f-a12c-7e3ffcc30827,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+2.98,Uber,1543213802407,Theatre District,Boston University,10.5,1.0,cae807aa-df05-4f5a-8b99-ee1b20bf58e9,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+2.48,Uber,1543601276035,South Station,Beacon Hill,9.5,1.0,5fc57814-54ac-4c5f-93f0-e7a7691952fd,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+2.66,Uber,1543811882441,Fenway,Theatre District,10.5,1.0,c9bd03e0-8220-4532-bffa-fabaf59d7ce5,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+2.38,Uber,1543361062232,North Station,South Station,9.0,1.0,bbff2587-49f7-46a5-b28f-668754fa8ea8,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+1.57,Uber,1544879713972,North End,Theatre District,8.0,1.0,2cc90a07-b8ed-4f32-bb9a-47890941fb24,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+2.87,Uber,1545154204854,Beacon Hill,North End,9.5,1.0,fd13486b-bad4-43bd-bc1d-0a7229d05e19,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+0.56,Uber,1544790303952,Haymarket Square,North Station,7.0,1.0,2bf474ef-a23b-4dfd-896a-f05653a0a5d1,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+2.79,Uber,1543555383711,Beacon Hill,Boston University,9.5,1.0,70926574-5115-4c39-a5c6-6110b68b5431,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+1.03,Uber,1543846382499,North Station,North End,7.0,1.0,614030b9-2441-4015-b997-86d49bffcdfe,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+1.4,Uber,1544927409549,South Station,Beacon Hill,9.5,1.0,8db472ba-e256-4956-90ee-3db98e12e864,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+3.42,Uber,1543434610603,North Station,Boston University,12.5,1.0,2e99c550-02f3-4f75-9f6d-587ef3be2180,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+1.12,Uber,1544898012079,North Station,North End,8.0,1.0,eef67423-5ec5-46ca-a8e1-2110298e7991,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+1.1,Uber,1543804982186,Fenway,Back Bay,7.0,1.0,dba7d813-d019-4f98-9e57-d064cd0b191c,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+1.97,Uber,1543484578201,Northeastern University,Beacon Hill,10.5,1.0,8f3ddd8f-1f85-4aad-b564-4748fc9b20fc,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+2.34,Uber,1543641180802,Back Bay,North End,9.5,1.0,a91082d6-5516-4070-9849-818ccabf80e7,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+2.66,Uber,1543843381118,Theatre District,Fenway,9.5,1.0,807a80be-e522-4ab6-9f8e-aab78a94aacb,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+1.16,Uber,1545008711661,West End,North End,7.5,1.0,aa4ab7e8-144a-474d-a830-dd4cee0f9fb0,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+2.32,Uber,1544874911177,Haymarket Square,Back Bay,10.5,1.0,ac2209df-1c23-44cc-a141-c1dc68af3003,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+2.48,Uber,1543490583102,Beacon Hill,Fenway,9.5,1.0,27071534-6c14-4f7f-9b4e-3f870b86a2a7,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+0.54,Uber,1544692208914,Financial District,South Station,7.5,1.0,8bd976c0-770a-4fb0-921a-0becac201208,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+4.74,Uber,1544796908857,Financial District,Boston University,14.0,1.0,e6198929-6c71-4b82-8146-a86d3ab225d0,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+2.01,Uber,1543324162239,Theatre District,South Station,8.0,1.0,a4053ee2-3156-4926-a794-2753e4c0d126,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+2.61,Uber,1543560183749,Beacon Hill,Northeastern University,12.5,1.0,e298e7d9-75a5-43be-bd3f-8f441e84f364,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+2.33,Uber,1543617481904,North End,Back Bay,13.0,1.0,dd11d787-f053-46c5-a71b-f9de0b4634c6,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+1.34,Uber,1543508284344,Fenway,Back Bay,8.5,1.0,74a265e1-b627-4d67-a520-3e9fb3045d06,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+1.16,Uber,1543572478875,West End,North End,8.5,1.0,bf9c39eb-7263-4f62-8bd5-749470fd0112,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+2.98,Uber,1543404985951,Theatre District,Boston University,11.5,1.0,1b6376b1-8a53-4273-b535-24754ebb7d91,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+1.61,Uber,1543457208039,Haymarket Square,Theatre District,8.0,1.0,f8f69a59-ff7e-47d6-bd18-6af49d750409,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
+1.33,Uber,1543278254796,Haymarket Square,Beacon Hill,8.0,1.0,020d94f7-8cbf-4c84-ae0f-b9603d9173ca,9a0e7b09-b92b-4c41-9779-2ad22b4d779d,WAV
